@@ -1,0 +1,8 @@
+node_modules
+dist
+*.local
+content/.cache
+content/raw
+content/taped-*.jpg
+content/mrp/raw
+content/mrp/*.jpg
